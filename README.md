@@ -2,7 +2,7 @@
 
 Sito di Gloria Bifani, consulente finanziaria (provincia di Ancona, clienti in tutta Italia).
 
-Una sola pagina, senza passaggi di build. Le animazioni usano GSAP, ScrollTrigger e Lenis, caricati da cdn.jsdelivr.net con versione fissa.
+Una sola pagina, senza passaggi di build. Le animazioni usano GSAP 3.12.5, ScrollTrigger e Lenis 1.1.13, salvati nella cartella `vendor/` (nessun caricamento da siti esterni).
 
 | File | Cosa contiene |
 |---|---|
@@ -33,7 +33,7 @@ Ispirate ai video di prompt-motion.com: ogni sezione è una "scena" con il suo m
 
 Sempre presenti: cornice da showreel con scena corrente e timecode, fondi colorati che si aprono a pieno schermo, cursore e pulsanti magnetici sul desktop.
 
-Chi ha impostato "riduci movimento" nel sistema vede tutto subito, fermo e senza sezioni bloccate. Se le librerie non si caricano, la pagina resta completa e i simulatori funzionano.
+Le animazioni partono anche sui dispositivi con "riduci movimento" attivo: in quel caso l'apertura è più rapida e lo scorrimento resta quello normale del sistema. Se JavaScript è disattivato, la pagina resta completa e ferma.
 
 ## Prima di pubblicare
 

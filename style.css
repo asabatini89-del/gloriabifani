@@ -456,20 +456,12 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 .js.motion .drop .ch{opacity:0}
 .js.motion .wordmark .ch{transform:translateY(105%)}
 
-/* chi preferisce meno movimento vede tutto subito, senza pin né rulli */
+/* se GSAP non si carica la pagina resta completa e ferma */
 .static .steps-pin{height:auto;padding:120px 0}
 .static .steps-track{width:auto;flex-wrap:wrap;transform:none !important;padding:0 var(--gut);max-width:1280px;margin-left:auto;margin-right:auto}
 .static .panel{width:auto;flex:1 1 300px}
 .static .panel .big{background-position:0 0}
 .static .ballbox{display:none}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
-  .a-house .draw,.a-chart .draw{stroke-dashoffset:0}
-  .a-house .win{transform:none}.a-house .key{transform:none}
-  .a-bars .b{transform:none}.a-sun .s{transform:none}.a-sun .rays{opacity:1;transform:none}
-  .a-chart .dot{offset-distance:100%;opacity:1}
-}
-
 /* =========================================================
    Schermi più piccoli
    ========================================================= */

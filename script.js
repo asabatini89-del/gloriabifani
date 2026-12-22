@@ -8,7 +8,9 @@
   const fine = matchMedia('(pointer: fine)').matches;
   const G = window.gsap, ST = window.ScrollTrigger;
   const hasGsap = !!(G && ST);
-  const motion = hasGsap && !reduce;
+  // Le animazioni restano attive anche con "riduci movimento": in quel caso
+  // niente scorrimento morbido e apertura più rapida.
+  const motion = hasGsap;
   if (!hasGsap) root.classList.remove('js');
   root.classList.add(motion ? 'motion' : 'static');
   if (hasGsap) G.registerPlugin(ST);
@@ -113,7 +115,7 @@
      Scorrimento morbido
      ========================================================= */
   let lenis = null;
-  if (motion && window.Lenis) {
+  if (motion && !reduce && window.Lenis) {
     lenis = new Lenis({ lerp: .1, smoothWheel: true });
     lenis.on('scroll', ST.update);
     G.ticker.add(t => lenis.raf(t * 1000));
@@ -406,7 +408,7 @@
       .to(introChars, { yPercent: -115, duration: .7, ease: 'expo.in', stagger: .015 }, 1.55)
       .to(intro, { yPercent: -100, duration: 1, ease: 'expo.inOut' }, 1.75)
       .add(() => heroTL.play(), 2.05);
-    if (!first) introTL.timeScale(2.6);
+    if (!first || reduce) introTL.timeScale(2.6);
 
     /* ---------- hero ---------- */
     G.set('#revealC', { attr: { r: 0 } });

@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gloria Bifani · Consulente finanziaria ad Ancona e online</title>
-<meta name="description" content="Gloria Bifani, consulente finanziaria in provincia di Ancona. Risparmio, mutui, pensione e impresa, con un metodo chiaro. In studio o in videochiamata, in tutta Italia.">
-<meta name="theme-color" content="#F7F2EA">
+<meta name="description" content="Gloria Bifani, consulente finanziaria Credem in provincia di Ancona. Risparmio, mutui, pensione e impresa, con un metodo chiaro. In studio o in videochiamata, in tutta Italia.">
+<meta name="theme-color" content="#F4EEE4">
 <meta property="og:title" content="Gloria Bifani · Consulente finanziaria">
 <meta property="og:description" content="Dai un piano ai tuoi progetti. Risparmio, mutui, pensione e impresa, in provincia di Ancona e online.">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body data-theme="light">
 
 <!-- icone -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -26,136 +26,163 @@
   <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3"/></symbol>
   <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
-  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12c0-4.4 3-7 7.5-7 0 4.4-3 7-7.5 7z"/><path d="M12 14.5c0-3.4-2.6-5.8-6.5-5.8 0 3.4 2.6 5.8 6.5 5.8z"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M3 18h18"/><path d="M6.5 18a5.5 5.5 0 0 1 11 0"/><path d="M12 5v3M4.9 8.9l2 2M19.1 8.9l-2 2"/></symbol>
-  <symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 12.5h18"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
   <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16L16 8M9 8h7v7"/></symbol>
+  <symbol id="i-star" viewBox="-50 -50 100 100"><path d="M0-46C4-20 4-20 13-44C9-17 9-17 29-36C16-12 16-12 40-23C18-6 18-6 46 0C18 6 18 6 40 23C16 12 16 12 29 36C9 17 9 17 13 44C4 20 4 20 0 46C-4 20-4 20-13 44C-9 17-9 17-29 36C-16 12-16 12-40 23C-18 6-18 6-46 0C-18-6-18-6-40-23C-16-12-16-12-29-36C-9-17-9-17-13-44C-4-20-4-20 0-46Z"/></symbol>
 </svg>
 
 <a class="skip" href="#main">Vai al contenuto</a>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Gloria Bifani, torna all'inizio">
-      <span class="mono" aria-hidden="true">GB</span>
-      <span><span class="brand-name" style="display:block">Gloria Bifani</span><span class="brand-sub" style="display:block">Consulente finanziaria</span></span>
-    </a>
-    <nav class="nav" aria-label="Sezioni">
-      <a href="#come-lavoro">Come lavoro</a>
-      <a href="#simulatori">Simulatori</a>
-      <a href="#chi-sono">Chi sono</a>
-      <a href="#domande">Domande</a>
-    </nav>
-    <a class="btn btn-primary btn-sm" href="#contatti"><svg class="icon"><use href="#i-cal"/></svg>Scrivimi</a>
+<!-- apertura: contatore e nome, poi il sipario sale -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-name"><span>Gloria</span><span><em>Bifani</em></span></div>
+  <div class="intro-foot mono">
+    <span>Consulente finanziaria · Ancona</span>
+    <span class="intro-count"><span class="odo" id="introOdo" data-digits="3"></span>%</span>
   </div>
+  <div class="intro-bar"><i id="introBar"></i></div>
+</div>
+
+<div class="cursor" aria-hidden="true"><i></i></div>
+
+<!-- cornice da "showreel": angoli, scena corrente, timecode -->
+<div class="hud" aria-hidden="true">
+  <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+  <div class="hud-scene mono"><span class="rec"></span><span id="hud-scene">01 — Il piano</span></div>
+  <div class="hud-time mono"><span id="hud-tc">00:00:00</span><span class="hud-bar"><i id="hud-prog"></i></span></div>
+</div>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Gloria Bifani, torna all'inizio">
+    <span class="mono-badge" aria-hidden="true">GB</span>
+    <span class="brand-txt"><b>Gloria Bifani</b><small>Consulente finanziaria</small></span>
+  </a>
+  <nav class="nav" aria-label="Sezioni">
+    <a href="#metodo">Metodo</a>
+    <a href="#simulatori">Simulatori</a>
+    <a href="#chi-sono">Chi sono</a>
+    <a href="#domande">Domande</a>
+  </nav>
+  <a class="btn btn-primary btn-sm" href="#contatti">Scrivimi<svg class="icon arrow"><use href="#i-arrow"/></svg></a>
 </header>
 
 <main id="main">
 
-<!-- ============ HERO ============ -->
-<section class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow" data-reveal>Consulente finanziaria · Ancona e tutta Italia</div>
-      <h1 data-split>Dai un <em>piano</em> ai tuoi progetti.</h1>
-      <p class="lead" data-reveal style="--d:450ms">Sono Gloria Bifani. Aiuto famiglie, professionisti e imprese a gestire i risparmi, comprare casa e pensare al futuro, con un metodo chiaro e una persona che risponde quando serve.</p>
-      <div class="hero-ctas" data-reveal style="--d:600ms">
+<!-- ============ 01 HERO ============ -->
+<section class="hero scene" id="top" data-theme="light" data-scene="01 — Il piano">
+  <canvas class="dots" id="dots" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="tag mono" data-in><span class="pulse"></span>Consulente finanziaria · Ancona e tutta Italia</div>
+      <h1 class="kinetic" aria-label="Dai un piano ai tuoi progetti.">
+        <span class="l1" aria-hidden="true" data-chars>Dai un <em>piano</em></span>
+        <span class="l2" aria-hidden="true"><span class="rot" id="rot"><span class="rw">ai tuoi progetti.</span></span></span>
+      </h1>
+      <p class="lead" data-in>Sono Gloria Bifani. Aiuto famiglie, professionisti e imprese a gestire i risparmi, comprare casa e pensare al futuro, con un metodo chiaro e una persona che risponde quando serve.</p>
+      <div class="hero-ctas" data-in>
         <a class="btn btn-primary" href="#contatti"><svg class="icon"><use href="#i-cal"/></svg>Prenota un primo incontro</a>
         <a class="btn btn-ghost" href="#simulatori">Prova i simulatori<svg class="icon arrow"><use href="#i-arrow"/></svg></a>
       </div>
-      <div class="hero-note" data-reveal style="--d:700ms">Senza impegno · 30 minuti · in studio o in videochiamata</div>
-      <div class="trust" data-reveal style="--d:800ms">
-        <div><svg class="icon"><use href="#i-shield"/></svg>Iscritta all'Albo OCF</div>
-        <div><svg class="icon"><use href="#i-video"/></svg>Anche in videochiamata</div>
-        <div><svg class="icon"><use href="#i-pen"/></svg>Firma digitale</div>
+      <div class="trust mono" data-in>
+        <span><svg class="icon"><use href="#i-shield"/></svg>Albo OCF</span>
+        <span><svg class="icon"><use href="#i-video"/></svg>Anche online</span>
+        <span><svg class="icon"><use href="#i-pen"/></svg>Firma digitale</span>
       </div>
     </div>
 
     <div class="visual">
-      <!-- L'arco richiama l'Arco di Traiano; dentro, l'alba sull'Adriatico e il Conero -->
-      <svg class="scene" viewBox="-20 -20 560 640" role="img" aria-label="Illustrazione: alba sul mare di Ancona dentro un arco">
+      <svg class="scene-svg" viewBox="-20 -20 560 640" role="img" aria-label="Illustrazione: il sole sorge sul mare di Ancona dentro un arco">
         <defs>
           <clipPath id="archClip"><path d="M0 600V260A260 260 0 0 1 520 260V600Z"/></clipPath>
           <clipPath id="skyClip"><rect x="0" y="0" width="520" height="392"/></clipPath>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#E7DDCF"/><stop offset=".6" stop-color="#F1DAC6"/><stop offset="1" stop-color="#F4C6A4"/>
-          </linearGradient>
-          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#1F5F73"/><stop offset="1" stop-color="#0F2536"/>
-          </linearGradient>
-          <radialGradient id="sunG" cx=".45" cy=".4" r=".7">
-            <stop offset="0" stop-color="#DB7F52"/><stop offset="1" stop-color="#C2643A"/>
-          </radialGradient>
+          <clipPath id="reveal"><circle id="revealC" cx="322" cy="330" r="700"/></clipPath>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7DDCF"/><stop offset=".6" stop-color="#F1DAC6"/><stop offset="1" stop-color="#F4C6A4"/></linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F5F73"/><stop offset="1" stop-color="#0F2536"/></linearGradient>
+          <radialGradient id="sunG" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#E08455"/><stop offset="1" stop-color="#C2643A"/></radialGradient>
         </defs>
-        <g class="arch-fill" clip-path="url(#archClip)">
-          <rect x="0" y="0" width="520" height="392" fill="url(#sky)"/>
-          <g clip-path="url(#skyClip)"><circle class="sun" cx="322" cy="392" r="74" fill="url(#sunG)"/></g>
-          <path class="hill" d="M380 392C420 384 470 379 520 382V392Z" fill="#3C5566" opacity=".45"/>
-          <path class="hill" d="M0 392V326C38 314 70 297 110 299C152 301 178 338 232 370C254 383 274 389 296 392Z" fill="#26394A"/>
-          <rect x="0" y="392" width="520" height="208" fill="url(#sea)"/>
-          <g class="refl" stroke="#F0B48F" stroke-linecap="round" stroke-width="3">
-            <line x1="262" y1="410" x2="382" y2="410" style="--i:0" opacity=".9"/>
-            <line x1="277" y1="424" x2="367" y2="424" style="--i:1" opacity=".75"/>
-            <line x1="290" y1="438" x2="354" y2="438" style="--i:2" opacity=".6"/>
-            <line x1="302" y1="452" x2="342" y2="452" style="--i:3" opacity=".45"/>
-            <line x1="311" y1="466" x2="333" y2="466" style="--i:4" opacity=".3"/>
+        <g clip-path="url(#archClip)">
+          <g clip-path="url(#reveal)"><rect x="0" y="0" width="520" height="392" fill="url(#sky)"/></g>
+          <g clip-path="url(#skyClip)">
+            <circle id="sunGlow" cx="322" cy="330" r="110" fill="#F0B48F" opacity=".35"/>
+            <circle id="sun" cx="322" cy="330" r="74" fill="url(#sunG)"/>
           </g>
-          <g fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round">
-            <path class="wave" style="--i:0" pathLength="1" d="M24 508q25-9 50 0t50 0t50 0t50 0"/>
-            <path class="wave" style="--i:1" pathLength="1" d="M250 540q25-9 50 0t50 0t50 0t50 0t50 0"/>
-            <path class="wave" style="--i:2" pathLength="1" d="M60 574q25-9 50 0t50 0t50 0"/>
+          <g clip-path="url(#reveal)">
+            <path d="M380 392C420 384 470 379 520 382V392Z" fill="#3C5566" opacity=".45"/>
+            <path id="conero" d="M0 392V326C38 314 70 297 110 299C152 301 178 338 232 370C254 383 274 389 296 392Z" fill="#26394A"/>
+            <rect x="0" y="392" width="520" height="208" fill="url(#sea)"/>
+            <g class="refl" stroke="#F0B48F" stroke-linecap="round" stroke-width="3">
+              <line x1="262" y1="410" x2="382" y2="410" opacity=".9"/><line x1="277" y1="424" x2="367" y2="424" opacity=".75"/>
+              <line x1="290" y1="438" x2="354" y2="438" opacity=".6"/><line x1="302" y1="452" x2="342" y2="452" opacity=".45"/>
+              <line x1="311" y1="466" x2="333" y2="466" opacity=".3"/>
+            </g>
+            <g fill="none" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="1.6" stroke-linecap="round">
+              <path class="wave w1" d="M-100 508q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0"/>
+              <path class="wave w2" d="M-100 540q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0"/>
+              <path class="wave w3" d="M-100 574q25-9 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0"/>
+            </g>
+            <path id="boat" d="M88 470h34l-6 7h-22zM104 468v-24l14 22z" fill="#F4EEE4" opacity=".9"/>
           </g>
+          <circle id="ping" cx="322" cy="330" r="10" fill="none" stroke="#C2643A" stroke-width="2" opacity="0"/>
         </g>
-        <path class="arch-line" pathLength="1" d="M-14 600V260A274 274 0 0 1 534 260V600" fill="none" stroke="#B08D57" stroke-width="1.6" opacity=".75"/>
+        <path id="archLine" pathLength="1" d="M-14 600V260A274 274 0 0 1 534 260V600" fill="none" stroke="#B08D57" stroke-width="1.6" opacity=".8"/>
       </svg>
 
-      <div class="float f-plan" style="--d:900ms" aria-hidden="true">
-        <div class="k">Il tuo piano</div>
-        <div class="goal"><b>Casa nuova</b><span class="num" data-count="68">68%</span></div>
-        <svg class="spark" viewBox="0 0 220 40" preserveAspectRatio="none"><path pathLength="1" d="M2 36C30 34 46 29 70 27S110 22 132 17S176 9 218 4" fill="none" stroke="#1F5F73" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
-        <div class="bar"><i></i></div>
+      <div class="float f-plan" aria-hidden="true">
+        <div class="k mono">Il tuo piano</div>
+        <div class="goal"><b>Casa nuova</b><span class="num" id="planPct">68%</span></div>
+        <svg class="spark" viewBox="0 0 220 44"><path id="sparkPath" d="M4 38C30 36 46 31 70 29S110 24 132 19S176 11 214 6" fill="none" stroke="#1F5F73" stroke-width="2.2" stroke-linecap="round"/><circle id="sparkDot" cx="214" cy="6" r="4.5" fill="#C2643A"/></svg>
+        <div class="bar"><i id="planBar"></i></div>
         <div class="ok"><svg class="icon"><use href="#i-check"/></svg>In linea con l'obiettivo</div>
       </div>
-      <div class="float f-meet" style="--d:1100ms" aria-hidden="true">
-        <div class="k">Primo incontro</div>
+      <div class="float f-meet" aria-hidden="true">
+        <div class="k mono">Primo incontro</div>
         <div class="row"><span class="cal"><svg class="icon"><use href="#i-cal"/></svg></span><div><b>30 minuti</b><small>senza impegno</small></div></div>
-        <div class="tags"><span>In studio</span><span>Online</span></div>
       </div>
     </div>
   </div>
+  <div class="cue mono" aria-hidden="true">Scorri<span></span></div>
 </section>
 
-<!-- ============ PER CHI ============ -->
-<section class="block" style="padding-top:24px" aria-labelledby="t-perchi">
+<!-- ============ 02 PAROLE IN MOVIMENTO ============ -->
+<section class="marquee scene" data-theme="accent" data-scene="02 — Di cosa parliamo" aria-label="Di cosa possiamo parlare">
+  <div class="mrow r1"><div class="mtrack"><span>Risparmio <svg class="star"><use href="#i-star"/></svg> Mutuo <svg class="star"><use href="#i-star"/></svg> Pensione <svg class="star"><use href="#i-star"/></svg> Impresa <svg class="star"><use href="#i-star"/></svg> </span></div></div>
+  <div class="mrow r2"><div class="mtrack"><span>un piano chiaro — una persona di riferimento — </span></div></div>
+  <div class="mrow r3"><div class="mtrack"><span>Casa <svg class="star"><use href="#i-star"/></svg> Famiglia <svg class="star"><use href="#i-star"/></svg> Futuro <svg class="star"><use href="#i-star"/></svg> Serenità <svg class="star"><use href="#i-star"/></svg> </span></div></div>
+</section>
+
+<!-- ============ 03 PER CHI ============ -->
+<section class="block scene moments-scene" data-theme="light" data-scene="03 — Per chi" aria-labelledby="t-perchi">
   <div class="wrap">
     <div class="head">
-      <div><div class="eyebrow" data-reveal>Come posso aiutarti</div><h2 id="t-perchi" data-split>Da dove <em>partiamo</em>?</h2></div>
-      <p class="muted" data-reveal style="--d:200ms">Ogni scelta finanziaria nasce da un progetto concreto. Scegli il tuo: ti spiego come posso aiutarti e da dove cominciare.</p>
+      <div><div class="label mono" data-in>03 — Come posso aiutarti</div><h2 id="t-perchi" data-words>Da dove <em>partiamo</em>?</h2></div>
+      <p data-in>Ogni scelta finanziaria nasce da un progetto concreto. Scegli il tuo e scrivimi: partiamo da lì.</p>
     </div>
-    <div class="moments" data-stagger>
-      <a class="moment" href="#contatti" data-lift data-topic="Mutuo">
-        <span class="ic"><svg class="icon"><use href="#i-home"/></svg></span>
+    <div class="moments">
+      <a class="moment" href="#contatti" data-topic="Mutuo">
+        <svg class="anim a-house" viewBox="0 0 80 64" aria-hidden="true"><path class="draw" pathLength="1" d="M8 58h64M16 58V30L40 10l24 20v28"/><rect class="win" x="33" y="38" width="14" height="20" rx="2"/><circle class="key" cx="58" cy="16" r="5"/></svg>
+        <span class="n mono">A</span>
         <h3>Sto comprando casa</h3>
         <p>Rata sostenibile, tasso fisso o variabile: ti seguo dalla richiesta del mutuo fino al rogito.</p>
         <span class="go">Parliamone<svg class="icon"><use href="#i-arrow"/></svg></span>
       </a>
-      <a class="moment" href="#contatti" data-lift data-topic="Risparmio">
-        <span class="ic"><svg class="icon"><use href="#i-leaf"/></svg></span>
+      <a class="moment" href="#contatti" data-topic="Risparmio">
+        <svg class="anim a-bars" viewBox="0 0 80 64" aria-hidden="true"><path d="M8 58h64" class="base"/><rect class="b b1" x="14" y="38" width="12" height="20" rx="2"/><rect class="b b2" x="34" y="28" width="12" height="30" rx="2"/><rect class="b b3" x="54" y="14" width="12" height="44" rx="2"/><circle class="coin" cx="60" cy="8" r="5"/></svg>
+        <span class="n mono">B</span>
         <h3>Voglio far crescere i risparmi</h3>
         <p>Soldi fermi sul conto? Costruiamo un piano adatto ai tuoi obiettivi e al rischio che vuoi correre.</p>
         <span class="go">Parliamone<svg class="icon"><use href="#i-arrow"/></svg></span>
       </a>
-      <a class="moment" href="#contatti" data-lift data-topic="Pensione">
-        <span class="ic"><svg class="icon"><use href="#i-sun"/></svg></span>
+      <a class="moment" href="#contatti" data-topic="Pensione">
+        <svg class="anim a-sun" viewBox="0 0 80 64" aria-hidden="true"><defs><clipPath id="hz"><rect x="0" y="0" width="80" height="46"/></clipPath></defs><g class="rays"><path d="M40 4v8M10 24l6 5M70 24l-6 5M22 9l4 7M58 9l-4 7"/></g><g clip-path="url(#hz)"><circle class="s" cx="40" cy="46" r="15"/></g><path class="base" d="M6 46h68M16 54h48M28 61h24"/></svg>
+        <span class="n mono">C</span>
         <h3>Penso alla pensione</h3>
         <p>Quanto mi servirà? Fondo pensione, vantaggi fiscali e un piano per arrivarci sereni.</p>
         <span class="go">Parliamone<svg class="icon"><use href="#i-arrow"/></svg></span>
       </a>
-      <a class="moment" href="#contatti" data-lift data-topic="Impresa">
-        <span class="ic"><svg class="icon"><use href="#i-case"/></svg></span>
+      <a class="moment" href="#contatti" data-topic="Impresa">
+        <svg class="anim a-chart" viewBox="0 0 80 64" aria-hidden="true"><path class="base" d="M8 8v50h64"/><path class="draw" pathLength="1" d="M12 50L26 40L36 44L50 26L60 30L72 12"/><circle class="dot" r="4"/></svg>
+        <span class="n mono">D</span>
         <h3>Ho un'impresa o una partita IVA</h3>
         <p>Finanziamenti, liquidità e protezione per te e per chi lavora con te.</p>
         <span class="go">Parliamone<svg class="icon"><use href="#i-arrow"/></svg></span>
@@ -164,58 +191,100 @@
   </div>
 </section>
 
-<!-- ============ COME LAVORO ============ -->
-<section class="block how" id="come-lavoro" aria-labelledby="t-come">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="eyebrow" data-reveal>Come lavoro</div><h2 id="t-come" data-split>Tre passi, <em>nessuna</em> sorpresa.</h2></div>
-      <p data-reveal style="--d:200ms">Prima di parlare di prodotti parliamo di te. Solo dopo scegliamo gli strumenti.</p>
+<!-- ============ 04 METODO (scorrimento orizzontale) ============ -->
+<section class="steps-scene scene" id="metodo" data-theme="dark" data-scene="04 — Il metodo" aria-labelledby="t-metodo">
+  <div class="steps-pin">
+    <div class="wrap steps-head">
+      <div class="label mono">04 — Come lavoro</div>
+      <h2 id="t-metodo" data-words>Tre passi, <em>nessuna</em> sorpresa.</h2>
     </div>
-    <div class="steps" data-stagger>
-      <div class="rail" aria-hidden="true"><i></i></div>
-      <div class="step" data-reveal><div class="n">1</div><h3>Ci conosciamo</h3><p>Un caffè in studio o una videochiamata. Mi racconti obiettivi, dubbi e situazione attuale.</p><span class="tag">30 minuti, senza impegno</span></div>
-      <div class="step" data-reveal><div class="n">2</div><h3>Costruiamo il piano</h3><p>Guardiamo cosa hai già e ti propongo una strategia chiara, con costi e rischi spiegati in parole semplici.</p><span class="tag">Tutto per iscritto</span></div>
-      <div class="step" data-reveal><div class="n">3</div><h3>Ti accompagno</h3><p>Ci rivediamo con regolarità e ogni volta che la vita cambia. Resto il tuo punto di riferimento.</p><span class="tag">Revisioni periodiche</span></div>
+    <div class="ballbox" aria-hidden="true"><span class="trail"></span><span class="trail"></span><span class="trail"></span><span class="trail"></span><span class="trail"></span><span class="ball" id="ball"></span><span class="shadow" id="ballShadow"></span></div>
+    <div class="steps-track">
+      <div class="ground" aria-hidden="true"><i></i></div>
+      <article class="panel">
+        <div class="big" data-n="01">01</div>
+        <h3>Ci conosciamo</h3>
+        <p>Un caffè in studio o una videochiamata. Mi racconti obiettivi, dubbi e situazione attuale.</p>
+        <span class="tag mono">30 minuti · senza impegno</span>
+      </article>
+      <article class="panel">
+        <div class="big" data-n="02">02</div>
+        <h3>Costruiamo il piano</h3>
+        <p>Guardiamo cosa hai già e ti propongo una strategia chiara, con costi e rischi spiegati in parole semplici.</p>
+        <span class="tag mono">Tutto per iscritto</span>
+      </article>
+      <article class="panel">
+        <div class="big" data-n="03">03</div>
+        <h3>Ti accompagno</h3>
+        <p>Ci rivediamo con regolarità e ogni volta che la vita cambia. Resto il tuo punto di riferimento.</p>
+        <span class="tag mono">Revisioni periodiche</span>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ============ SIMULATORI ============ -->
-<section class="block sims" id="simulatori" aria-labelledby="t-sim">
+<!-- ============ 05 IL TEMPO (grafico guidato dallo scorrimento) ============ -->
+<section class="time scene" data-theme="sea" data-scene="05 — Il tempo" aria-labelledby="t-time">
+  <div class="time-pin">
+    <div class="wrap time-grid">
+      <div class="time-copy">
+        <div class="label mono">05 — Il tempo lavora per te</div>
+        <h2 id="t-time" data-words>250 € al mese. <em>Guarda</em> cosa fa il tempo.</h2>
+        <div class="year mono">Anno <b id="tYear">0</b> / 30</div>
+        <div class="tval"><span class="odo" id="tVal" data-digits="6"></span><small>€</small></div>
+        <div class="tpaid mono">Versati <b id="tPaid">0 €</b></div>
+      </div>
+      <svg class="tchart" viewBox="0 0 800 420" aria-hidden="true">
+        <defs><linearGradient id="tAreaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0B48F" stop-opacity=".45"/><stop offset="1" stop-color="#F0B48F" stop-opacity="0"/></linearGradient></defs>
+        <g class="axes"><path d="M40 20V380H780"/><text x="40" y="404">oggi</text><text x="780" y="404" text-anchor="end">30 anni</text></g>
+        <g class="gridl"><path d="M40 290H780M40 200H780M40 110H780"/></g>
+        <path id="tPaidLine" class="paid" fill="none"/>
+        <path id="tArea" class="area"/>
+        <path id="tLine" class="line" fill="none"/>
+        <circle id="tDot" r="9"/>
+        <circle id="tDotRing" r="9" fill="none"/>
+        <g id="tTip"><rect x="-64" y="-46" width="128" height="30" rx="15"/><text id="tTipTxt" x="0" y="-26" text-anchor="middle">+0 €</text></g>
+      </svg>
+    </div>
+    <p class="wrap tnote mono">Esempio con rendimento ipotetico costante del 4% annuo, al lordo di costi e tasse. Non è una previsione.</p>
+  </div>
+</section>
+
+<!-- ============ 06 SIMULATORI ============ -->
+<section class="block scene sims" id="simulatori" data-theme="light" data-scene="06 — Simulatori" aria-labelledby="t-sim">
   <div class="wrap">
     <div class="head">
-      <div><div class="eyebrow" data-reveal>Fai due conti</div><h2 id="t-sim" data-split>I numeri, <em>prima</em> di parlarne.</h2></div>
-      <p data-reveal style="--d:200ms">Due simulatori semplici. Muovi i cursori e i risultati si aggiornano subito. Poi, se vuoi, li guardiamo insieme sulla tua situazione reale.</p>
+      <div><div class="label mono" data-in>06 — Fai due conti</div><h2 id="t-sim" data-words>I numeri, <em>prima</em> di parlarne.</h2></div>
+      <p data-in>Muovi i cursori: i risultati si aggiornano subito. Poi, se vuoi, li guardiamo insieme sulla tua situazione reale.</p>
     </div>
 
-    <div class="sim" data-lift>
+    <div class="sim">
       <div class="tabs" role="tablist" aria-label="Scegli il simulatore">
         <button role="tab" id="tab-mutuo" aria-controls="p-mutuo" aria-selected="true">Mutuo</button>
         <button role="tab" id="tab-risp" aria-controls="p-risp" aria-selected="false" tabindex="-1">Risparmio</button>
         <span class="pill" aria-hidden="true"></span>
       </div>
 
-      <!-- Mutuo -->
-      <div class="panel" id="p-mutuo" role="tabpanel" aria-labelledby="tab-mutuo">
+      <div class="panel-sim" id="p-mutuo" role="tabpanel" aria-labelledby="tab-mutuo">
         <div class="inputs">
           <div class="field">
             <div class="field-top"><label for="m-imp">Importo del mutuo</label><output for="m-imp" id="o-imp">180.000 €</output></div>
             <input type="range" id="m-imp" min="30000" max="600000" step="5000" value="180000">
-            <div class="scale"><span>30.000 €</span><span>600.000 €</span></div>
+            <div class="scale mono"><span>30.000 €</span><span>600.000 €</span></div>
           </div>
           <div class="field">
             <div class="field-top"><label for="m-anni">Durata</label><output for="m-anni" id="o-anni">25 anni</output></div>
             <input type="range" id="m-anni" min="5" max="30" step="1" value="25">
-            <div class="scale"><span>5 anni</span><span>30 anni</span></div>
+            <div class="scale mono"><span>5 anni</span><span>30 anni</span></div>
           </div>
           <div class="field">
             <div class="field-top"><label for="m-tasso">Tasso annuo fisso</label><output for="m-tasso" id="o-tasso">3,10%</output></div>
             <input type="range" id="m-tasso" min="1" max="6" step="0.05" value="3.1">
-            <div class="scale"><span>1%</span><span>6%</span></div>
+            <div class="scale mono"><span>1%</span><span>6%</span></div>
           </div>
         </div>
         <div class="result" aria-live="polite">
-          <div class="k">Rata mensile</div>
+          <div class="k mono">Rata mensile</div>
           <div class="big"><span id="r-rata">863 €</span> <small>al mese</small></div>
           <div class="split" aria-hidden="true"><i class="cap" id="s-cap" style="flex-grow:180"></i><i class="int" id="s-int" style="flex-grow:79"></i></div>
           <div class="legend"><span style="--c:#5FB3C9">Capitale</span><span style="--c:#F0B48F">Interessi</span></div>
@@ -225,22 +294,21 @@
           </div>
           <p class="note">Rata costante (ammortamento alla francese). Esclusi spese, imposte e assicurazioni.</p>
           <div class="spacer"></div>
-          <a class="btn btn-sm" href="#contatti" data-topic="Mutuo">Verifichiamolo insieme<svg class="icon arrow"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-light btn-sm" href="#contatti" data-topic="Mutuo">Verifichiamolo insieme<svg class="icon arrow"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
 
-      <!-- Risparmio -->
-      <div class="panel" id="p-risp" role="tabpanel" aria-labelledby="tab-risp" hidden>
+      <div class="panel-sim" id="p-risp" role="tabpanel" aria-labelledby="tab-risp" hidden>
         <div class="inputs">
           <div class="field">
             <div class="field-top"><label for="p-mese">Versamento mensile</label><output for="p-mese" id="o-mese">250 €</output></div>
             <input type="range" id="p-mese" min="50" max="1500" step="25" value="250">
-            <div class="scale"><span>50 €</span><span>1.500 €</span></div>
+            <div class="scale mono"><span>50 €</span><span>1.500 €</span></div>
           </div>
           <div class="field">
             <div class="field-top"><label for="p-anni">Per quanti anni</label><output for="p-anni" id="o-panni">20 anni</output></div>
             <input type="range" id="p-anni" min="5" max="40" step="1" value="20">
-            <div class="scale"><span>5 anni</span><span>40 anni</span></div>
+            <div class="scale mono"><span>5 anni</span><span>40 anni</span></div>
           </div>
           <div class="field">
             <div class="field-top"><span class="lbl" id="l-scen">Scenario ipotetico</span></div>
@@ -252,19 +320,16 @@
           </div>
         </div>
         <div class="result" aria-live="polite">
-          <div class="k" id="r-plabel">Valore ipotetico dopo 20 anni</div>
+          <div class="k mono" id="r-plabel">Valore ipotetico dopo 20 anni</div>
           <div class="big"><span id="r-val">91.700 €</span></div>
           <svg class="chart" id="chart" viewBox="0 0 400 170" aria-hidden="true">
             <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FB3C9" stop-opacity=".35"/><stop offset="1" stop-color="#5FB3C9" stop-opacity="0"/></linearGradient></defs>
-            <line class="grid" x1="0" y1="150" x2="400" y2="150"/>
-            <line class="grid" x1="0" y1="100" x2="400" y2="100"/>
-            <line class="grid" x1="0" y1="50" x2="400" y2="50"/>
+            <line class="grid" x1="0" y1="150" x2="400" y2="150"/><line class="grid" x1="0" y1="100" x2="400" y2="100"/><line class="grid" x1="0" y1="50" x2="400" y2="50"/>
             <path id="c-area" fill="url(#area)"/>
             <path id="c-paid" fill="none" stroke="#8FB3C2" stroke-width="1.6" stroke-dasharray="5 5"/>
             <path id="c-val" fill="none" stroke="#5FB3C9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
             <circle id="c-dot" r="5" fill="#fff" stroke="#5FB3C9" stroke-width="2.5"/>
-            <text x="0" y="168">Oggi</text>
-            <text id="c-end" x="400" y="168" text-anchor="end">20 anni</text>
+            <text x="0" y="168">Oggi</text><text id="c-end" x="400" y="168" text-anchor="end">20 anni</text>
           </svg>
           <div class="legend" style="margin-top:6px"><span style="--c:#5FB3C9">Valore ipotetico</span><span style="--c:#8FB3C2">Quanto hai versato</span></div>
           <div class="rows">
@@ -273,63 +338,69 @@
           </div>
           <p class="note">Rendimento annuo ipotetico e costante, al lordo di costi e tasse. Non è una previsione: i mercati salgono e scendono.</p>
           <div class="spacer"></div>
-          <a class="btn btn-sm" href="#contatti" data-topic="Risparmio">Costruiamo il tuo piano<svg class="icon arrow"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-light btn-sm" href="#contatti" data-topic="Risparmio">Costruiamo il tuo piano<svg class="icon arrow"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
     </div>
-
-    <p class="disclaimer" data-reveal>Le simulazioni hanno solo scopo illustrativo e non costituiscono consulenza né offerta di prodotti finanziari. I risultati reali dipendono dalle condizioni del singolo prodotto e dall'andamento dei mercati.</p>
+    <p class="disclaimer">Le simulazioni hanno solo scopo illustrativo e non costituiscono consulenza né offerta di prodotti finanziari. I risultati reali dipendono dalle condizioni del singolo prodotto e dall'andamento dei mercati.</p>
   </div>
 </section>
 
-<!-- ============ CHI SONO ============ -->
-<section class="block about" id="chi-sono" aria-labelledby="t-chi">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow" data-reveal>Il mio modo di lavorare</div>
-      <p class="quote" id="quote">Se una cosa non riesco a spiegartela in parole semplici, non è la cosa giusta per te.</p>
-      <div class="sign" data-reveal>Gloria</div>
+<!-- ============ 07 CHI SONO ============ -->
+<section class="block scene about" id="chi-sono" data-theme="dark" data-scene="07 — Chi sono" aria-labelledby="t-chi">
+  <div class="wrap about-grid">
+    <div class="morph-wrap" aria-hidden="true">
+      <svg class="morph" viewBox="-170 -170 340 340">
+        <g class="orbit"></g>
+        <path id="morph" fill="#C2643A"/>
+        <text x="0" y="16" text-anchor="middle" class="mono-gb">GB</text>
+      </svg>
     </div>
     <div>
-      <div class="eyebrow" data-reveal>Chi sono</div>
-      <h2 id="t-chi" data-split>Ciao, sono <em>Gloria</em>.</h2>
-      <p class="bio" data-reveal>Sono consulente finanziaria e lavoro in provincia di Ancona, dove il sole sorge e tramonta sul mare. Affianco le persone nelle diverse tappe della vita, per aiutarle a fare le scelte più coerenti con i loro obiettivi.</p>
-      <ul class="where" data-stagger>
-        <li data-reveal><svg class="icon"><use href="#i-pin"/></svg><div><b>In studio, in provincia di Ancona</b><span>Ci vediamo di persona, con calma.</span></div></li>
-        <li data-reveal><svg class="icon"><use href="#i-video"/></svg><div><b>In videochiamata, ovunque tu sia</b><span>Da Milano a Palermo: stesso metodo, stessa attenzione.</span></div></li>
-        <li data-reveal><svg class="icon"><use href="#i-pen"/></svg><div><b>Documenti e firme online</b><span>Niente viaggi e poca carta.</span></div></li>
+      <div class="label mono" data-in>07 — Chi sono</div>
+      <h2 id="t-chi" data-words>Ciao, sono <em>Gloria</em>.</h2>
+      <p class="quote" id="quote">Se una cosa non riesco a spiegartela in parole semplici, non è la cosa giusta per te.</p>
+      <p class="bio" data-in>Sono consulente finanziaria Credem e lavoro in provincia di Ancona, dove il sole sorge e tramonta sul mare. Affianco le persone nelle diverse tappe della vita, per aiutarle a fare le scelte più coerenti con i loro obiettivi.</p>
+      <ul class="where">
+        <li data-in><svg class="icon"><use href="#i-pin"/></svg><div><b>In studio, in provincia di Ancona</b><span>Ci vediamo di persona, con calma.</span></div></li>
+        <li data-in><svg class="icon"><use href="#i-video"/></svg><div><b>In videochiamata, ovunque tu sia</b><span>Da Milano a Palermo: stesso metodo, stessa attenzione.</span></div></li>
+        <li data-in><svg class="icon"><use href="#i-pen"/></svg><div><b>Documenti e firme online</b><span>Niente viaggi e poca carta.</span></div></li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ============ DOMANDE E PAROLE ============ -->
-<section class="block qa" id="domande" aria-labelledby="t-faq">
-  <div class="wrap">
+<!-- ============ 08 DOMANDE E PAROLE ============ -->
+<section class="block scene qa" id="domande" data-theme="light" data-scene="08 — Domande" aria-labelledby="t-faq">
+  <div class="wrap qa-grid">
     <div>
-      <div class="eyebrow" data-reveal>Domande frequenti</div>
-      <h2 id="t-faq" data-split>Le domande che <em>tutti</em> si fanno.</h2>
-      <div class="faq" data-stagger>
-        <div class="q" data-reveal>
+      <div class="label mono" data-in>08 — Domande frequenti</div>
+      <h2 id="t-faq" data-words>Le domande che <em>tutti</em> si fanno.</h2>
+      <div class="faq">
+        <div class="q" data-in>
           <button type="button" aria-expanded="true" aria-controls="a1" id="q1">Quanto costa il primo incontro?<span class="pm" aria-hidden="true"></span></button>
           <div class="a" id="a1" role="region" aria-labelledby="q1"><div><p>Nulla, e non ti impegna a niente. È il momento per conoscerci e capire se posso esserti utile. Costi e commissioni di ogni soluzione te li do sempre per iscritto, prima di qualsiasi decisione.</p></div></div>
         </div>
-        <div class="q" data-reveal>
+        <div class="q" data-in>
           <button type="button" aria-expanded="false" aria-controls="a2" id="q2">Serve un patrimonio minimo per iniziare?<span class="pm" aria-hidden="true"></span></button>
           <div class="a" id="a2" role="region" aria-labelledby="q2"><div><p>No. Si può partire anche da piccole cifre, per esempio con un piano di accumulo mensile. Conta più avere un obiettivo chiaro che una grande somma.</p></div></div>
         </div>
-        <div class="q" data-reveal>
+        <div class="q" data-in>
           <button type="button" aria-expanded="false" aria-controls="a3" id="q3">Abito lontano da Ancona: possiamo fare tutto online?<span class="pm" aria-hidden="true"></span></button>
           <div class="a" id="a3" role="region" aria-labelledby="q3"><div><p>Sì. Ci sentiamo in videochiamata e i documenti si firmano in digitale. Se passi dalle Marche, ci vediamo volentieri anche in studio.</p></div></div>
         </div>
-        <div class="q" data-reveal>
+        <div class="q" data-in>
           <button type="button" aria-expanded="false" aria-controls="a4" id="q4">Cosa devo portare al primo incontro?<span class="pm" aria-hidden="true"></span></button>
           <div class="a" id="a4" role="region" aria-labelledby="q4"><div><p>Niente di obbligatorio. Se vuoi, porta gli ultimi estratti conto, il contratto del mutuo o le polizze che hai già: mi aiutano a darti indicazioni più precise.</p></div></div>
         </div>
       </div>
     </div>
-    <aside class="gloss" data-lift aria-labelledby="t-gloss">
-      <div class="eyebrow">Glossario</div>
+    <aside class="gloss" aria-labelledby="t-gloss">
+      <div class="ring-stage" aria-hidden="true">
+        <div class="ring"></div>
+        <span class="ring-dot"></span>
+      </div>
+      <div class="label mono">Glossario</div>
       <h3 id="t-gloss">Le parole, spiegate semplici.</h3>
       <dl>
         <dt>TAEG</dt><dd>Il costo totale di un finanziamento in percentuale annua: interessi più spese. È il numero giusto per confrontare due offerte.</dd>
@@ -343,52 +414,51 @@
   </div>
 </section>
 
-<!-- ============ CONTATTI ============ -->
-<section class="cta" id="contatti" aria-labelledby="t-cta">
-  <div class="wrap">
-    <div class="cta-box" data-lift>
-      <div style="position:relative;z-index:1">
-        <div class="eyebrow">Contatti</div>
-        <h2 id="t-cta" data-split>Il primo passo è una <em>chiacchierata</em>.</h2>
-        <p class="lead">Raccontami in due righe di cosa vorresti parlare. Ti ricontatto io per fissare l'incontro, nel modo che preferisci.</p>
-        <ul class="checks">
-          <li><svg class="icon"><use href="#i-check"/></svg>Rispondo di persona</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>In studio, in videochiamata o al telefono</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>Nessun impegno, nessuna pressione</li>
-        </ul>
-        <div class="direct">
-          <a href="mailto:gbifani@pfcredem.it"><svg class="icon"><use href="#i-mail"/></svg>gbifani@pfcredem.it</a>
-          <a href="https://www.linkedin.com/in/gloria-bifani-676760105/" target="_blank" rel="noopener">LinkedIn<svg class="icon"><use href="#i-out"/></svg></a>
-          <a href="https://www.facebook.com/gloriabifaniconsulente/" target="_blank" rel="noopener">Facebook<svg class="icon"><use href="#i-out"/></svg></a>
-          <a href="https://goo.gl/maps/ZzFpncz1gNTuvo4h8" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg>Dove sono</a>
-        </div>
+<!-- ============ 09 CONTATTI ============ -->
+<section class="cta scene" id="contatti" data-theme="dark" data-scene="09 — Contatti" aria-labelledby="t-cta">
+  <svg class="truchet" id="truchet" aria-hidden="true"></svg>
+  <div class="wrap cta-grid">
+    <div>
+      <div class="label mono">09 — Contatti</div>
+      <h2 class="drop" id="t-cta" aria-label="Parliamone."><span data-chars>Parliamone<em>.</em></span></h2>
+      <p class="lead">Il primo passo è una chiacchierata. Raccontami in due righe di cosa vorresti parlare: ti ricontatto io per fissare l'incontro.</p>
+      <ul class="checks">
+        <li><svg class="icon"><use href="#i-check"/></svg>Rispondo di persona</li>
+        <li><svg class="icon"><use href="#i-check"/></svg>In studio, in videochiamata o al telefono</li>
+        <li><svg class="icon"><use href="#i-check"/></svg>Nessun impegno, nessuna pressione</li>
+      </ul>
+      <div class="direct">
+        <a href="mailto:gbifani@pfcredem.it"><svg class="icon"><use href="#i-mail"/></svg>gbifani@pfcredem.it</a>
+        <a href="https://www.linkedin.com/in/gloria-bifani-676760105/" target="_blank" rel="noopener">LinkedIn<svg class="icon"><use href="#i-out"/></svg></a>
+        <a href="https://www.facebook.com/gloriabifaniconsulente/" target="_blank" rel="noopener">Facebook<svg class="icon"><use href="#i-out"/></svg></a>
+        <a href="https://goo.gl/maps/ZzFpncz1gNTuvo4h8" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg>Dove sono</a>
       </div>
-
-      <form class="form" id="form" novalidate>
-        <div class="row">
-          <label class="fld"><span>Nome</span><input name="nome" autocomplete="name" required></label>
-          <label class="fld"><span>Email o telefono</span><input name="contatto" autocomplete="email" required></label>
-        </div>
-        <fieldset class="chips" id="topics">
-          <legend class="lab">Di cosa vorresti parlare?</legend>
-          <label><input type="radio" name="tema" value="Mutuo"><span>Mutuo</span></label>
-          <label><input type="radio" name="tema" value="Risparmio" checked><span>Risparmio</span></label>
-          <label><input type="radio" name="tema" value="Pensione"><span>Pensione</span></label>
-          <label><input type="radio" name="tema" value="Impresa"><span>Impresa</span></label>
-          <label><input type="radio" name="tema" value="Altro"><span>Altro</span></label>
-        </fieldset>
-        <div class="lab" id="l-modo">Come preferisci incontrarci?</div>
-        <div class="seg" role="radiogroup" aria-labelledby="l-modo">
-          <label><input type="radio" name="modo" value="In studio"><span>In studio</span></label>
-          <label><input type="radio" name="modo" value="Videochiamata" checked><span>Video</span></label>
-          <label><input type="radio" name="modo" value="Telefono"><span>Telefono</span></label>
-        </div>
-        <label class="fld"><span>Messaggio (facoltativo)</span><textarea name="messaggio" rows="3"></textarea></label>
-        <button class="btn btn-primary" type="submit">Prepara il messaggio<svg class="icon arrow"><use href="#i-arrow"/></svg></button>
-        <p class="msg" id="form-msg" role="status"></p>
-        <p class="alt">Si apre la tua app di posta con il testo già scritto. Oppure scrivi a <a href="mailto:gbifani@pfcredem.it">gbifani@pfcredem.it</a></p>
-      </form>
     </div>
+
+    <form class="form" id="form" novalidate>
+      <div class="row">
+        <label class="fld"><span>Nome</span><input name="nome" autocomplete="name" required></label>
+        <label class="fld"><span>Email o telefono</span><input name="contatto" autocomplete="email" required></label>
+      </div>
+      <fieldset class="chips" id="topics">
+        <legend class="lab">Di cosa vorresti parlare?</legend>
+        <label><input type="radio" name="tema" value="Mutuo"><span>Mutuo</span></label>
+        <label><input type="radio" name="tema" value="Risparmio" checked><span>Risparmio</span></label>
+        <label><input type="radio" name="tema" value="Pensione"><span>Pensione</span></label>
+        <label><input type="radio" name="tema" value="Impresa"><span>Impresa</span></label>
+        <label><input type="radio" name="tema" value="Altro"><span>Altro</span></label>
+      </fieldset>
+      <div class="lab" id="l-modo">Come preferisci incontrarci?</div>
+      <div class="seg" role="radiogroup" aria-labelledby="l-modo">
+        <label><input type="radio" name="modo" value="In studio"><span>In studio</span></label>
+        <label><input type="radio" name="modo" value="Videochiamata" checked><span>Video</span></label>
+        <label><input type="radio" name="modo" value="Telefono"><span>Telefono</span></label>
+      </div>
+      <label class="fld"><span>Messaggio (facoltativo)</span><textarea name="messaggio" rows="3"></textarea></label>
+      <button class="btn btn-primary" type="submit">Prepara il messaggio<svg class="icon arrow"><use href="#i-arrow"/></svg></button>
+      <p class="msg" id="form-msg" role="status"></p>
+      <p class="alt">Si apre la tua app di posta con il testo già scritto. Oppure scrivi a <a href="mailto:gbifani@pfcredem.it">gbifani@pfcredem.it</a></p>
+    </form>
   </div>
 </section>
 
@@ -397,20 +467,19 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#top"><span class="mono" aria-hidden="true">GB</span><span><span class="brand-name" style="display:block">Gloria Bifani</span><span class="brand-sub" style="display:block">Consulente finanziaria</span></span></a>
-      <nav aria-label="Piè di pagina">
-        <a href="#come-lavoro">Come lavoro</a>
-        <a href="#simulatori">Simulatori</a>
-        <a href="#chi-sono">Chi sono</a>
-        <a href="#contatti">Contatti</a>
-      </nav>
+      <a class="brand" href="#top"><span class="mono-badge" aria-hidden="true">GB</span><span class="brand-txt"><b>Gloria Bifani</b><small>Consulente finanziaria</small></span></a>
+      <div class="mandante"><span class="mono">Società mandante</span><b class="credem">Credem</b></div>
     </div>
-    <p class="legal">Dott.ssa Gloria Bifani · Consulente finanziaria abilitata all'offerta fuori sede, iscritta all'Albo unico dei consulenti finanziari (OCF), n. iscrizione: da inserire · Società mandante: da inserire.<br>I contenuti di questo sito hanno finalità informativa e non costituiscono consulenza né offerta di prodotti o servizi finanziari. Le simulazioni sono indicative. © 2026 Gloria Bifani</p>
+    <div class="wordmark" aria-hidden="true"><span>Gloria</span> <span>Bifani</span></div>
+    <p class="legal">Dott.ssa Gloria Bifani · Consulente finanziaria abilitata all'offerta fuori sede, iscritta all'Albo unico dei consulenti finanziari (OCF), n. iscrizione: da inserire · Società mandante: Credem – Credito Emiliano S.p.A.<br>I contenuti di questo sito hanno finalità informativa e non costituiscono consulenza né offerta di prodotti o servizi finanziari. Le simulazioni sono indicative. © 2026 Gloria Bifani</p>
   </div>
 </footer>
 
 <div class="mbar" id="mbar"><a class="btn btn-primary" href="#contatti"><svg class="icon"><use href="#i-cal"/></svg>Prenota un primo incontro</a></div>
 
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

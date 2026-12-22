@@ -38,7 +38,7 @@ Chi ha impostato "riduci movimento" nel sistema vede tutto subito, fermo e senza
 ## Prima di pubblicare
 
 - [ ] Numero di iscrizione all'Albo OCF nel piè di pagina (ora c'è scritto "da inserire").
-- [ ] Confermare la ragione sociale della mandante (ora: Credem – Credito Emiliano S.p.A.) e sostituire la scritta "Credem" con il logo ufficiale fornito da Credem, secondo le sue regole d'uso del marchio.
+- [ ] Confermare la ragione sociale della mandante (ora: Credem – Credito Emiliano S.p.A.) e che l'uso del logo nel piè di pagina rispetti le regole del marchio Credem.
 - [ ] Via libera della società mandante per il sito e soprattutto per i simulatori.
 - [ ] Informativa privacy (il modulo apre l'app di posta del visitatore; i caratteri arrivano da Google Fonts).
 - [ ] Gloria rilegge i testi: primo incontro senza costi, firma digitale, videochiamata, risposte alle domande.

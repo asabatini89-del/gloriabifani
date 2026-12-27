@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direzioni visive Gloria Bifani</title>
+<meta name="claude:search" content="Tre bozze della parte alta di un sito per una consulente patrimoniale, una sotto l'altra, ciascuna con la sua idea visiva: albero di famiglia, anelli del tempo e impaginazione editoriale con i numeri. Ogni bozza ha nome, idea, riferimento, pregio e rischio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#151515;font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+/* schede di presentazione */
+.note{padding:40px max(5vw,16px) 30px;border-top:1px solid #e3e3e3;background:#fff;color:#151515}
+.note .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px 48px}
+.note h2{font:500 clamp(28px,3.4vw,40px)/1.05 "Cormorant Garamond",serif;margin:0}
+.note h2 small{display:block;font:600 14px Inter,sans-serif;color:#666;margin-bottom:8px}
+.note dl{margin:0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 14px;font-size:15px}
+.note dt{color:#666}.note dd{margin:0}
+.top{padding:48px max(5vw,16px) 36px}.top .in{max-width:1240px;margin:0 auto}
+.top h1{font:500 clamp(34px,4.6vw,52px)/1.05 "Cormorant Garamond",serif;margin:0 0 12px}
+.top p{max-width:70ch;margin:0 0 6px;color:#555}
+/* logo */
+.lk{--f:24px;display:inline-flex;align-items:center;gap:calc(var(--f)*.24);text-decoration:none;color:inherit}
+.lk svg{height:calc(var(--f)*1.42);width:auto;fill:currentColor;flex:none}
+.lk .tx{display:flex;flex-direction:column;line-height:1}
+.lk .n{font:400 var(--f)/1 "Cormorant Garamond",serif;white-space:nowrap;word-spacing:.08em}.lk .n i{font-style:italic}
+.lk .q{font:400 calc(var(--f)*.31)/1 Montserrat,sans-serif;letter-spacing:.02em;margin-top:calc(var(--f)*.18);padding-left:.1em;white-space:nowrap}
+/* intestazione comune */
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px max(5vw,16px)}
+.hd nav{display:flex;gap:26px;font-size:14px;align-items:center}
+.hd nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;border:1px solid currentColor}
+.hero{position:relative;overflow:hidden}
+.hero h3{font-family:"Cormorant Garamond",serif;font-weight:500;line-height:1.04;margin:0;letter-spacing:-.005em}
+.lead{max-width:44ch;font-size:17px;margin:20px 0 0}
+.who{font-size:14px;margin:14px 0 0;opacity:.8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.proof{display:flex;flex-wrap:wrap;gap:8px 28px;margin:34px 0 0;padding:0;list-style:none;font-size:14px}
+.proof b{display:block;font:500 28px/1 "Cormorant Garamond",serif;font-variant-numeric:lining-nums;margin-bottom:4px}
+.fine{font-size:12.5px;opacity:.7;margin-top:12px}
+
+/* ===== A · Albero di famiglia ===== */
+.A{--g:#173A33;--g2:#24524a;--p:#FBFAF6;--b:#A8823A;background:var(--p);color:var(--g)}
+.A .hd{background:var(--p);border-bottom:1px solid #e6e2d8}
+.A .hd .btn{background:var(--g);color:#fff;border-color:var(--g)}
+.A .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:680px}
+.A .txt{background:var(--g);color:#F4F1EA;padding:64px max(5vw,16px) 56px}
+.A h3{font-size:clamp(40px,4.6vw,62px);max-width:13ch}
+.A .btn.pri{background:#F4F1EA;color:var(--g);border-color:#F4F1EA}
+.A .btn.sec{color:#F4F1EA}
+.A .pic{display:flex;align-items:center;justify-content:center;padding:30px max(3vw,16px)}
+.A svg.tree{width:100%;max-width:660px;height:auto}
+.tree .ln{fill:none;stroke:var(--g);stroke-width:1.4}
+.tree .nd{fill:var(--p);stroke:var(--g);stroke-width:1.4}
+.tree .gold{fill:none;stroke:var(--b);stroke-width:3;stroke-linecap:round}
+.tree .ndg{fill:var(--b)}
+.tree text{font-family:Montserrat,sans-serif;font-size:13px;fill:var(--g)}
+.tree .tl{font:italic 400 27px "Cormorant Garamond",serif}
+.tree .ts{font-size:15px;fill:#4b625c}
+.A .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
+.A.on .draw{animation:draw 1.6s cubic-bezier(.6,0,.2,1) forwards}
+.A .fade{opacity:0;transform:translateY(6px)}
+.A.on .fade{animation:fade .8s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1;transform:none}}
+
+/* ===== B · Anelli del tempo ===== */
+.B{--r:#4A1C27;--r2:#5c2733;--c:#F5EEE4;--o:#D3AE6A;background:var(--r);color:var(--c)}
+.B .hd .btn{color:var(--c)}
+.B .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;align-items:center;min-height:680px;padding:20px max(5vw,16px) 56px}
+.B h3{font-size:clamp(42px,4.8vw,66px);max-width:14ch}
+.B .btn.pri{background:var(--c);color:var(--r);border-color:var(--c)}
+.B svg.rings{width:100%;max-width:780px;height:auto;justify-self:end}
+.rings .ring{fill:none;stroke:rgba(245,238,228,.42);stroke-width:1.2;transform-origin:300px 300px;transform:scale(.2);opacity:0}
+.rings .ring.o{stroke:var(--o);stroke-width:2.2}
+.rings text{font:400 12.5px Montserrat,sans-serif;fill:var(--c);opacity:0}
+.rings .lab{font:italic 400 27px "Cormorant Garamond",serif}
+.rings .tick{stroke:rgba(245,238,228,.5);stroke-width:1;opacity:0}
+.B.on .ring{animation:grow 1.4s cubic-bezier(.2,.7,.2,1) forwards}
+.B.on .rings text,.B.on .tick{animation:fade .7s ease forwards}
+@keyframes grow{to{transform:none;opacity:1}}
+
+/* ===== C · Editoriale con i numeri ===== */
+.C{--k:#121A22;--u:#2747A8;--l:#dfe2e6;background:#fff;color:var(--k)}
+.C .hd{border-bottom:1px solid var(--l)}
+.C .hd .btn{background:var(--u);color:#fff;border-color:var(--u)}
+.C .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;padding:64px max(5vw,16px) 40px;max-width:1340px;margin:0 auto}
+.C h3{font-size:clamp(44px,5vw,70px);max-width:14ch}
+.C .btn.pri{background:var(--u);color:#fff;border-color:var(--u)}
+.C ol{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--k)}
+.C li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--l)}
+.C li b{font:500 26px/1.1 "Cormorant Garamond",serif}
+.C li span{grid-column:1;font-size:14.5px;color:#4a5560}
+.C li a{grid-row:1/3;grid-column:2;align-self:center;text-decoration:none;color:var(--u);font-size:22px;transition:transform .25s}
+.C li:hover a{transform:translateX(4px)}
+.C .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--l);max-width:1340px;margin:0 auto;padding:0 max(5vw,16px) 50px}
+.C .figs div{padding:22px 18px 0 0}
+.C .figs b{display:block;font:500 clamp(38px,4.4vw,58px)/1 "Cormorant Garamond",serif;font-variant-numeric:lining-nums}
+.C .figs b em{font-style:normal;color:var(--u)}
+.C .figs span{font-size:14px;color:#4a5560}
+.C .fine{padding:0 max(5vw,16px) 40px;max-width:1340px;margin:-30px auto 0}
+.C .rise{opacity:0;transform:translateY(14px)}
+.C.on .rise{animation:fade .9s cubic-bezier(.2,.7,.2,1) forwards}
+
+@media(max-width:900px){
+ .note .in{grid-template-columns:1fr}
+ .hd nav a:not(.btn){display:none}
+ .A .grid,.B .grid,.C .grid{grid-template-columns:1fr;min-height:0}
+ .A .pic{order:-1;padding-top:10px}
+ .B svg.rings{justify-self:center;max-width:420px;order:-1}
+ .C .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){.hd .btn{display:none}.proof{gap:14px 22px}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gb" viewBox="6 7 166 164"><path fill-rule="evenodd" d="M136.91 168.20C144.82 167.14 152.31 163.78 158.58 158.48C161.97 155.62 165.00 151.54 167.08 147.03C167.62 145.85 168.69 142.73 168.81 141.98C168.85 141.68 169.04 140.65 169.21 139.69C169.81 136.49 169.67 133.40 168.73 129.01C167.32 122.43 161.53 115.70 154.06 112.00C150.71 110.34 145.04 108.63 139.99 107.76C137.83 107.39 137.25 107.18 137.25 106.76C137.25 106.43 137.47 106.29 138.64 105.89C141.83 104.80 144.98 103.18 148.45 100.87C151.60 98.76 154.10 96.20 156.34 92.78C161.21 85.35 160.29 75.56 154.06 68.58C150.09 64.13 143.39 60.91 135.81 59.82C131.61 59.22 132.34 59.23 108.69 59.24C82.41 59.25 75.23 59.32 74.71 59.59C74.30 59.79 73.95 60.52 74.07 60.92C74.33 61.77 74.92 62.00 77.47 62.25C84.19 62.89 87.40 64.98 88.59 69.47C89.00 71.05 89.14 76.74 89.02 86.90C88.94 93.58 88.93 93.74 88.68 94.08C88.20 94.72 88.49 94.70 77.41 94.79C66.08 94.87 66.22 94.87 65.31 95.56C64.20 96.40 64.25 97.68 65.41 98.27C65.94 98.54 65.97 98.54 76.81 98.60C88.42 98.66 88.26 98.65 88.67 99.27C88.90 99.62 88.98 102.65 89.03 113.00L89.06 119.31L88.78 119.84C87.70 121.87 81.24 126.26 75.81 128.66C69.40 131.50 61.34 131.77 55.75 129.34C46.85 125.46 39.13 116.40 34.64 104.56C34.35 103.81 33.92 102.68 33.69 102.06C32.21 98.14 30.73 91.95 30.18 87.38C30.08 86.52 29.88 85.00 29.75 84.00C29.16 79.64 29.01 75.81 29.25 71.50C29.38 69.26 29.44 68.62 30.00 63.81C30.39 60.40 31.76 53.66 32.58 51.11C32.75 50.59 33.02 49.69 33.18 49.11C34.93 42.97 39.54 33.60 43.19 28.74C45.34 25.87 48.74 22.18 51.05 20.20C58.06 14.15 64.81 11.50 73.17 11.50C80.42 11.50 85.57 13.29 91.75 17.95C94.64 20.13 96.39 21.86 98.54 24.66C99.17 25.48 100.13 26.72 100.66 27.42C103.49 31.09 105.26 34.69 107.63 41.59C108.21 43.29 108.66 44.39 108.87 44.63C109.63 45.52 110.64 45.07 110.88 43.73C110.96 43.28 110.99 39.37 110.97 32.86C110.94 23.47 110.92 22.65 110.72 22.20C110.11 20.85 105.60 17.43 100.97 14.79C96.17 12.06 92.31 10.70 85.48 9.31C76.81 7.55 68.19 7.83 59.38 10.14C50.75 12.41 46.17 14.46 38.68 19.41C33.08 23.11 28.39 27.24 24.48 31.94C20.31 36.95 18.02 40.34 15.46 45.26C13.89 48.29 11.80 53.25 10.89 56.12C7.93 65.46 7.24 74.87 8.88 83.39C10.39 91.27 12.78 97.45 17.22 105.00C23.25 115.25 32.53 123.97 43.05 129.27C47.42 131.48 53.22 133.28 58.25 134.01C61.03 134.42 65.90 134.42 68.88 134.01C74.74 133.21 82.49 130.17 86.86 126.96C87.73 126.32 88.02 126.20 88.43 126.30C89.08 126.46 89.06 126.12 89.05 141.12L89.04 155.06L88.72 156.69C87.57 162.56 84.79 164.89 77.80 165.79C76.16 166.00 75.55 166.25 75.28 166.83C75.02 167.38 75.17 167.83 75.75 168.23L76.19 168.53L97.44 168.47C109.12 168.44 119.56 168.46 120.62 168.50C121.69 168.55 125.23 168.58 128.50 168.56C134.13 168.53 134.57 168.52 136.91 168.20ZM117.05 165.24C115.65 165.13 115.30 165.06 113.31 164.42C109.67 163.25 107.81 161.00 106.80 156.56C106.56 155.51 106.43 131.86 106.59 120.31C106.69 113.63 106.69 113.56 106.96 113.18C107.51 112.41 109.66 111.59 113.19 110.80C114.01 110.62 115.03 110.38 115.44 110.28C116.47 110.03 123.11 109.91 124.90 110.12C134.01 111.16 140.93 114.88 144.94 120.88C146.75 123.59 148.63 127.87 149.00 130.12C149.08 130.64 149.26 131.57 149.39 132.19C150.41 136.82 149.22 143.97 146.51 149.56C144.93 152.84 143.77 154.56 141.75 156.67C135.34 163.35 127.57 166.05 117.05 165.24ZM107.41 108.28C107.26 108.25 107.02 108.09 106.88 107.91C106.64 107.61 106.63 107.42 106.63 103.58C106.63 98.22 106.34 98.62 110.31 98.38C112.90 98.23 116.26 97.77 117.75 97.37C119.23 96.97 119.82 96.39 119.51 95.64C119.21 94.93 119.30 94.94 113.11 94.88C106.86 94.81 107.13 94.84 106.79 94.04C106.59 93.55 106.55 69.69 106.75 68.15C107.02 66.12 108.24 64.34 109.93 63.52C111.27 62.87 112.09 62.75 115.50 62.66C127.77 62.38 134.51 65.56 137.95 73.26C138.32 74.08 138.74 75.22 138.88 75.79C139.03 76.35 139.28 77.29 139.45 77.87C139.81 79.11 140.06 82.64 139.94 84.62C139.60 89.83 137.28 95.51 134.15 98.77C130.87 102.18 125.48 105.07 120.75 105.94C120.17 106.05 118.84 106.31 117.81 106.51C116.78 106.71 115.19 106.99 114.28 107.13C113.37 107.27 112.21 107.47 111.72 107.57C110.01 107.94 107.69 108.32 107.41 108.28Z"/></symbol></svg>
+
+<header class="top"><div class="in">
+<h1>Tre direzioni per il sito di Gloria Bifani</h1>
+<p>Stesso titolo, stessi testi, stesso logo 05B. Cambia l'idea visiva che racconta "il patrimonio di famiglia, da una generazione all'altra".</p>
+<p>Il mio consiglio è la A, l'albero di famiglia: è l'unica delle tre che mostra davvero il passaggio tra generazioni.</p>
+</div></header>
+
+<!-- ================= A ================= -->
+<section class="note"><div class="in">
+<h2><small>Direzione A · consigliata</small>Albero di famiglia</h2>
+<dl>
+<dt>Idea</dt><dd>Tre generazioni disegnate a filo: ciò che si riceve (eredità), ciò che si costruisce (investimenti, risparmio, tutela), ciò che si lascia (passaggio generazionale). Una linea d'ottone attraversa l'albero da un capo all'altro.</dd>
+<dt>Riferimento</dt><dd><a href="https://brandingstyleguides.com/guide/assembly-wealth/">Assembly Wealth, manuale 2024</a>, copertina: un campo di colore pieno accanto a un'unica illustrazione che racconta un percorso. Qui il percorso è l'albero.</dd>
+<dt>Colori</dt><dd>Verde bosco #173A33, carta #FBFAF6, ottone #A8823A solo per la linea che passa da una generazione all'altra.</dd>
+<dt>Caratteri</dt><dd>Cormorant Garamond per i titoli, come il logo; Montserrat per i testi, come la qualifica.</dd>
+<dt>Movimento</dt><dd>Medio: l'albero si disegna all'apertura, poi la linea d'ottone scende fino ai figli.</dd>
+<dt>Pregio</dt><dd>Spiega il servizio prima ancora di leggere: nessun concorrente "da sportello" può usarla.</dd>
+<dt>Rischio</dt><dd>Se il disegno diventa troppo letterale sembra un albero genealogico da anagrafe: va tenuto astratto, con pochi nodi.</dd>
+</dl></div></section>
+<section class="hero A" data-hero>
+<div class="hd"><a class="lk" href="#"><svg viewBox="0 0 166 164"><use href="#gb"/></svg><span class="tx"><span class="n"><i>Gloria</i> Bifani</span><span class="q">Consulente patrimoniale</span></span></a>
+<nav><a href="#">Il patrimonio</a><a href="#">Come lavoro</a><a href="#">Recensioni</a><a href="#">Chi sono</a><a class="btn" href="#">Primo incontro</a></nav></div>
+<div class="grid">
+<div class="txt">
+<h3>Il patrimonio di famiglia, da una generazione all'altra.</h3>
+<p class="lead">Investimenti, tutela, risparmio, passaggio ai figli ed eredità, con una sola persona che conosce tutta la storia.</p>
+<p class="who">Consulente patrimoniale Credem · provincia di Ancona e tutta Italia</p>
+<div class="cta"><a class="btn pri" href="#">Chiedi un primo incontro</a><a class="btn sec" href="#">Leggi le recensioni</a></div>
+<ul class="proof"><li><b>15 mln+</b>patrimonio seguito</li><li><b>100+</b>clienti</li><li><b>10+</b>anni di attività</li><li><b>5,0</b>12 recensioni Google</li></ul>
+<p class="fine">Dati da confermare con Credem prima della pubblicazione.</p>
+</div>
+<div class="pic">
+<svg class="tree" viewBox="60 40 660 510" role="img" aria-label="Albero di tre generazioni: ciò che si riceve, ciò che si costruisce, ciò che si lascia">
+ <!-- generazione 1 -->
+ <path class="ln draw" style="--len:140;animation-delay:.1s" d="M230 92H370"/>
+ <path class="ln draw" style="--len:96;animation-delay:.5s" d="M300 92V188"/>
+ <!-- generazione 2 -->
+ <path class="ln draw" style="--len:170;animation-delay:.8s" d="M215 252H385"/>
+ <path class="ln draw" style="--len:120;animation-delay:1.1s" d="M300 252V372"/>
+ <path class="ln draw" style="--len:300;animation-delay:1.3s" d="M150 372H450"/>
+ <path class="ln draw" style="--len:60;animation-delay:1.6s" d="M150 372V432M450 372V432"/>
+ <!-- filo d'ottone -->
+ <path class="gold draw" style="--len:420;animation-delay:2.1s;animation-duration:2.2s" d="M230 92H300V252H300V372H450V432"/>
+ <circle class="nd fade" style="animation-delay:.1s" cx="230" cy="92" r="13"/><circle class="nd fade" style="animation-delay:.2s" cx="370" cy="92" r="13"/>
+ <circle class="nd fade" style="animation-delay:.8s" cx="215" cy="252" r="13"/><circle class="nd fade" style="animation-delay:.9s" cx="385" cy="252" r="13"/>
+ <circle class="nd fade" style="animation-delay:1.6s" cx="150" cy="446" r="13"/><circle class="nd fade" style="animation-delay:1.7s" cx="300" cy="446" r="13"/><circle class="nd fade" style="animation-delay:1.8s" cx="450" cy="446" r="13"/>
+ <path class="ln draw" style="--len:74;animation-delay:1.6s" d="M300 372V432"/>
+ <circle class="ndg fade" style="animation-delay:4s" cx="450" cy="446" r="7"/>
+ <text class="tl fade" style="animation-delay:.6s" x="400" y="86">Ciò che si riceve</text>
+ <text class="ts fade" style="animation-delay:.7s" x="400" y="112">Eredità</text>
+ <text class="tl fade" style="animation-delay:1.2s" x="412" y="246">Ciò che si costruisce</text>
+ <text class="ts fade" style="animation-delay:1.3s" x="412" y="272">Investimenti · risparmio · tutela</text>
+ <text class="tl fade" style="animation-delay:2s" x="150" y="500">Ciò che si lascia</text>
+ <text class="ts fade" style="animation-delay:2.1s" x="150" y="526">Passaggio generazionale</text>
+</svg>
+</div></div></section>
+
+<!-- ================= B ================= -->
+<section class="note"><div class="in">
+<h2><small>Direzione B</small>Anelli del tempo</h2>
+<dl>
+<dt>Idea</dt><dd>Gli anelli di un tronco: ogni anno ne aggiunge uno. Il patrimonio cresce per strati, dal risparmio all'eredità, e l'anello d'oro è quello che passa ai figli.</dd>
+<dt>Riferimento</dt><dd>Nessun manuale: nasce da un dato, come suggerisce la voce "Cercarne uno diverso" della guida agli stili, e dal simulatore di risparmio che resta sul sito.</dd>
+<dt>Colori</dt><dd>Bordeaux #4A1C27 su tutta la sezione, avorio #F5EEE4 per i testi, oro #D3AE6A per un solo anello.</dd>
+<dt>Caratteri</dt><dd>Cormorant Garamond per i titoli; Inter per i testi.</dd>
+<dt>Movimento</dt><dd>Medio: gli anelli crescono dal centro all'apertura, uno dopo l'altro.</dd>
+<dt>Pregio</dt><dd>Calda e riconoscibile: il bordeaux la separa dal blu delle banche e dal verde Credem.</dd>
+<dt>Rischio</dt><dd>Il fondo scuro su tutta la pagina stanca nelle sezioni lunghe (domande, recensioni): andrebbe alternato al chiaro.</dd>
+</dl></div></section>
+<section class="hero B" data-hero>
+<div class="hd"><a class="lk" href="#"><svg viewBox="0 0 166 164"><use href="#gb"/></svg><span class="tx"><span class="n"><i>Gloria</i> Bifani</span><span class="q">Consulente patrimoniale</span></span></a>
+<nav><a href="#">Il patrimonio</a><a href="#">Come lavoro</a><a href="#">Recensioni</a><a href="#">Chi sono</a><a class="btn" href="#">Primo incontro</a></nav></div>
+<div class="grid">
+<div>
+<h3>Il patrimonio di famiglia, da una generazione all'altra.</h3>
+<p class="lead">Investimenti, tutela, risparmio, passaggio ai figli ed eredità, con una sola persona che conosce tutta la storia.</p>
+<p class="who">Consulente patrimoniale Credem · provincia di Ancona e tutta Italia</p>
+<div class="cta"><a class="btn pri" href="#">Chiedi un primo incontro</a><a class="btn" href="#">Leggi le recensioni</a></div>
+<ul class="proof"><li><b>15 mln+</b>patrimonio seguito</li><li><b>100+</b>clienti</li><li><b>10+</b>anni di attività</li><li><b>5,0</b>12 recensioni Google</li></ul>
+<p class="fine">Dati da confermare con Credem prima della pubblicazione.</p>
+</div>
+<svg class="rings" viewBox="-230 0 1060 600" role="img" aria-label="Anelli concentrici: risparmio, investimenti, tutela, passaggio generazionale, eredità">
+ <g id="rg"></g>
+</svg>
+</div></section>
+
+<!-- ================= C ================= -->
+<section class="note"><div class="in">
+<h2><small>Direzione C</small>Editoriale con i numeri</h2>
+<dl>
+<dt>Idea</dt><dd>Nessuna illustrazione: il titolo grande, le cinque aree come l'indice di una rivista e i numeri veri in evidenza. Parla la sostanza.</dd>
+<dt>Riferimento</dt><dd><a href="https://brandingstyleguides.com/guide/jpmorgan-chase/">JPMorgan Chase, manuale 2024</a>, copertina: solo il nome in un graziato, su fondo neutro, senza altro. Qui logo e titoli in Cormorant portano da soli l'identità.</dd>
+<dt>Colori</dt><dd>Bianco, inchiostro #121A22, blu oltremare #2747A8 per pulsanti e collegamenti.</dd>
+<dt>Caratteri</dt><dd>Cormorant Garamond per titoli e numeri; Inter per i testi.</dd>
+<dt>Movimento</dt><dd>Sobrio: testi e righe salgono piano all'apertura, la freccia si sposta al passaggio del mouse.</dd>
+<dt>Pregio</dt><dd>La più chiara e veloce da leggere, perfetta su telefono.</dd>
+<dt>Rischio</dt><dd>Senza una foto di Gloria resta impersonale; senza i numeri approvati da Credem perde la sua forza.</dd>
+</dl></div></section>
+<section class="hero C" data-hero>
+<div class="hd"><a class="lk" href="#"><svg viewBox="0 0 166 164"><use href="#gb"/></svg><span class="tx"><span class="n"><i>Gloria</i> Bifani</span><span class="q">Consulente patrimoniale</span></span></a>
+<nav><a href="#">Il patrimonio</a><a href="#">Come lavoro</a><a href="#">Recensioni</a><a href="#">Chi sono</a><a class="btn" href="#">Primo incontro</a></nav></div>
+<div class="grid">
+<div class="rise">
+<h3>Il patrimonio di famiglia, da una generazione all'altra.</h3>
+<p class="lead">Investimenti, tutela, risparmio, passaggio ai figli ed eredità, con una sola persona che conosce tutta la storia.</p>
+<p class="who">Consulente patrimoniale Credem · provincia di Ancona e tutta Italia</p>
+<div class="cta"><a class="btn pri" href="#">Chiedi un primo incontro</a><a class="btn" href="#">Leggi le recensioni</a></div>
+</div>
+<ol class="rise" style="animation-delay:.2s">
+<li><b>Investimenti</b><span>Un portafoglio costruito sui tuoi obiettivi e rivisto con te.</span><a href="#" aria-label="Investimenti">→</a></li>
+<li><b>Tutela del patrimonio</b><span>Proteggere ciò che hai da imprevisti, rischi e scelte affrettate.</span><a href="#" aria-label="Tutela">→</a></li>
+<li><b>Risparmio</b><span>Mettere da parte con un piano, anche poco alla volta.</span><a href="#" aria-label="Risparmio">→</a></li>
+<li><b>Passaggio generazionale</b><span>Preparare per tempo ciò che lascerai ai figli.</span><a href="#" aria-label="Passaggio generazionale">→</a></li>
+<li><b>Gestione dell'eredità</b><span>Successione, divisione e investimento di ciò che ricevi.</span><a href="#" aria-label="Eredità">→</a></li>
+</ol>
+</div>
+<div class="figs rise" style="animation-delay:.4s">
+<div><b>15<em> mln+</em></b><span>di patrimonio seguito</span></div>
+<div><b>100<em>+</em></b><span>clienti</span></div>
+<div><b>10<em>+</em></b><span>anni di attività</span></div>
+<div><b>5,0</b><span>su 12 recensioni Google</span></div>
+</div>
+<p class="fine">Dati da confermare con Credem prima della pubblicazione.</p>
+</section>
+
+<script>
+{
+ // anelli della direzione B
+ const g=document.getElementById('rg'),C=300,labs=['Risparmio','Investimenti','Tutela','Passaggio ai figli','Eredità'];
+ const ring=(r,k,wob,cls,d)=>{let p='';for(let a=0;a<=360;a+=6){const t=a*Math.PI/180,rr=r+Math.sin(t*3+k)*wob+Math.sin(t*5+k*2)*wob*.5;p+=(a?'L':'M')+(C+rr*Math.cos(t)).toFixed(1)+' '+(C+rr*Math.sin(t)).toFixed(1)}return `<path class="ring ${cls}" style="animation-delay:${d}s" d="${p}Z"/>`};
+ let h='';const n=22;
+ for(let i=1;i<=n;i++){const r=14+i*12.4;h+=ring(r,i*.7,2+i*.18,i===18?'o':'',(i*.07).toFixed(2))}
+ const R=14+n*12.4,pos=[[4,200],[9,-28],[13,24],[18,62],[22,-128]];
+ pos.forEach(([i,deg],k)=>{const r=14+i*12.4,t=deg*Math.PI/180,x=C+r*Math.cos(t),y=C+r*Math.sin(t),left=Math.cos(t)<0,ex=left?C-R-18:C+R+18;
+  h+=`<circle class="tick" style="animation-delay:${1.6+k*.15}s;fill:var(--c)" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3"/>`;
+  h+=`<path class="tick" style="animation-delay:${1.6+k*.15}s" d="M${x.toFixed(1)} ${y.toFixed(1)}H${ex.toFixed(1)}"/>`;
+  h+=`<text class="lab" text-anchor="${left?'end':'start'}" style="animation-delay:${1.6+k*.15}s" x="${(ex+(left?-8:8)).toFixed(1)}" y="${(y+6).toFixed(1)}">${labs[k]}</text>`});
+ g.innerHTML=h;
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.25});
+ document.querySelectorAll('[data-hero]').forEach(s=>io.observe(s));
+}
+</script>
+</body></html>

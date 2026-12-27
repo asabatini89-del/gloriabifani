@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadro delle decisioni</title>
+<meta name="claude:search" content="Pagina che raccoglie le decisioni prese per il rifacimento di un sito, tappa per tappa, con lo stato di ciascuna (deciso, ipotesi, aperto) e i materiali che mancano. Simile a un registro di progetto.">
+<style>
+:root{--bg:#f7f6f2;--carta:#fff;--ink:#1b1d1f;--sub:#5c6166;--line:#dcd9d1;--ok:#1f6b4a;--ip:#8a5a00;--ap:#5c6166;--rv:#a3301f}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:clamp(24px,5vw,64px) clamp(16px,4vw,40px) 80px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,50px);letter-spacing:-.015em}
+h2{font-size:clamp(23px,2.8vw,31px);margin:0 0 20px}
+p{margin:0}
+section{margin-top:clamp(44px,6vw,72px)}
+.meta{color:var(--sub);margin-top:10px}
+.prossima{margin-top:28px;padding:18px 0 18px 20px;border-left:3px solid var(--ink);max-width:720px;font-size:19px}
+.prossima b{display:block;font-size:14px;color:var(--sub);font-weight:500}
+.conta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;font-size:15px}
+.st{font-size:14px;font-weight:600;white-space:nowrap}
+.st::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;border:2px solid currentColor}
+.deciso{color:var(--ok)}.ipotesi{color:var(--ip)}.aperto{color:var(--ap)}.rivedere{color:var(--rv)}
+.deciso::before,.rivedere::before{background:currentColor}
+.tappa{display:grid;grid-template-columns:220px 1fr;gap:12px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.tappa h3{font-size:22px}
+.dec{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:0 0 16px}
+.dec:last-child{padding-bottom:0}
+.dec .tema{font-size:14px;color:var(--sub);grid-column:1}
+.dec .scelta{font-size:18px;grid-column:1;overflow-wrap:anywhere}
+.dec .motivo{color:var(--sub);font-size:15px;grid-column:1}
+.dec .st{grid-column:2;grid-row:1}
+.vuoto{color:var(--sub)}
+.dirs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 24px}
+.hero{min-height:220px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;border:1px solid var(--line)}
+.hero strong{font-weight:400;font-size:29px;line-height:1.1;overflow-wrap:anywhere}
+.hero i{display:block;width:84px;height:9px}
+.dir.si .hero{outline:3px solid var(--ok);outline-offset:4px}
+.dir h3{font-size:21px;margin:18px 0 6px}
+.dir p{font-size:15px;margin-top:6px}
+.dir a{color:inherit}
+ol{list-style:none;padding:0;margin:0;counter-reset:n}
+ol li{counter-increment:n;display:grid;grid-template-columns:40px 1fr;padding:18px 0;border-top:1px solid var(--line)}
+ol li::before{content:counter(n);font-family:Georgia,serif;font-size:20px;color:var(--sub)}
+ol h3{font-size:20px}
+ol p{font-size:15px;color:var(--sub);margin-top:4px}
+ul{margin:0;padding-left:20px}ul li{padding:4px 0}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media(max-width:720px){.tappa{grid-template-columns:1fr}.dec{grid-template-columns:1fr}.dec .st{grid-column:1;grid-row:auto}}
+@media print{body,html{background:#fff}section{break-inside:avoid-page}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+
+<!-- MODIFICARE SOLO QUESTO BLOCCO -->
+<script type="application/json" id="dati">
+{
+  "progetto": "Rifacimento del sito",
+  "cliente": "Gloria Bifani, consulente finanziaria Credem",
+  "aggiornato": "27 dicembre 2026",
+  "prossima": "Logo: quale delle quattro versioni (05B, 01B, 02B, 06B)?",
+  "tappe": [
+    {
+      "nome": "Brand",
+      "decisioni": [
+        {
+          "tema": "Posizionamento",
+          "scelta": "Segue il patrimonio di una famiglia da una generazione all'altra: investimenti oggi, tutela, passaggio ai figli, eredità",
+          "motivo": "Tiene insieme tutti i temi da mettere al centro",
+          "stato": "deciso"
+        },
+        {
+          "tema": "Qualifica sotto il nome",
+          "scelta": "Consulente patrimoniale",
+          "motivo": "Più vicina al nuovo focus; non è il titolo dell'albo, va confermata con Credem",
+          "stato": "deciso"
+        },
+        {
+          "tema": "Logo",
+          "scelta": "Monogramma GB della prova + nome in Cormorant Garamond e qualifica in Montserrat; versione da scegliere (consigliata 05B)",
+          "motivo": "Da decidere insieme guardando la tavola di confronto",
+          "stato": "aperto"
+        },
+        {
+          "tema": "Tono",
+          "scelta": "Riservato, preciso, vicino",
+          "motivo": "Chi affida il patrimonio di famiglia cerca discrezione e competenza, non entusiasmo",
+          "stato": "ipotesi"
+        },
+        {
+          "tema": "Da evitare",
+          "scelta": "Tutto ciò che sembra fatto con l'AI (effetti decorativi, contatori, etichette tecniche, card uguali, frasi generiche); il risalto a mutui e finanziamenti",
+          "motivo": "Indicazione del committente",
+          "stato": "deciso"
+        },
+        {
+          "tema": "Intoccabili",
+          "scelta": "Credem come società mandante, con il logo ufficiale Credem Financial Wellbanker",
+          "motivo": "Obbligo e garanzia per il visitatore",
+          "stato": "deciso"
+        }
+      ]
+    },
+    {
+      "nome": "Pubblico e obiettivo",
+      "decisioni": []
+    },
+    {
+      "nome": "Offerta e prove",
+      "decisioni": [
+        {
+          "tema": "Recensioni Google",
+          "scelta": "Da integrare nel sito, con il collegamento alla scheda Google",
+          "motivo": "Indicazione del committente; Google non si legge in automatico, servono i testi",
+          "stato": "aperto"
+        },
+        {
+          "tema": "Servizi in primo piano",
+          "scelta": "Investimenti, tutela del patrimonio, risparmio, passaggio generazionale, gestione dell'eredità; mutui e finanziamenti in secondo piano",
+          "motivo": "Indicazione del committente",
+          "stato": "deciso"
+        }
+      ]
+    },
+    {
+      "nome": "Direzione visiva",
+      "decisioni": []
+    },
+    {
+      "nome": "Contenuti e vincoli",
+      "decisioni": []
+    },
+    {
+      "nome": "Struttura",
+      "decisioni": []
+    }
+  ],
+  "direzioni": [],
+  "struttura": [],
+  "mancano": [
+    "Testi delle recensioni Google (nome come appare, stelle, testo, data) e link alla scheda",
+    "Conferma di Credem sulla qualifica \"Consulente patrimoniale\" e sull'uso delle recensioni nel sito",
+    "Numero di iscrizione all'albo OCF",
+    "Foto di Gloria",
+    "File vettoriale originale del monogramma GB, se esiste"
+  ]
+}
+</script>
+<!-- FINE BLOCCO -->
+
+<script>
+(function(){
+  var D=JSON.parse(document.getElementById('dati').textContent), app=document.getElementById('app');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined&&x!==null)e.textContent=x;return e}
+  function add(p){for(var i=1;i<arguments.length;i++)if(arguments[i])p.appendChild(arguments[i]);return p}
+  var ST={'deciso':'Deciso','ipotesi':'Ipotesi','aperto':'Aperto','da rivedere':'Da rivedere'};
+  function stato(s){s=ST[s]?s:'aperto';return el('span','st '+(s==='da rivedere'?'rivedere':s),ST[s])}
+  function sez(t){var s=el('section');s.appendChild(el('h2','',t));app.appendChild(s);return s}
+  document.title=(D.cliente||'')+' · Quadro delle decisioni';
+
+  var h=el('header');
+  add(h,el('h1','',D.progetto),el('p','meta',[D.cliente,D.aggiornato&&('aggiornato il '+D.aggiornato)].filter(Boolean).join(' · ')));
+  if(D.prossima){var p=el('p','prossima');add(p,el('b','','Prossima decisione'),document.createTextNode(D.prossima));h.appendChild(p)}
+  var n={};(D.tappe||[]).forEach(function(t){(t.decisioni||[]).forEach(function(d){var k=ST[d.stato]?d.stato:'aperto';n[k]=(n[k]||0)+1})});
+  if(Object.keys(n).length){var c=el('div','conta');Object.keys(ST).forEach(function(k){if(n[k]){var s=stato(k);s.textContent=ST[k]+': '+n[k];c.appendChild(s)}});h.appendChild(c)}
+  app.appendChild(h);
+
+  var s=sez('Decisioni');
+  (D.tappe||[]).forEach(function(t,i){
+    var r=el('div','tappa'),b=el('div');
+    r.appendChild(el('h3','',(i+1)+'. '+t.nome));
+    if(!(t.decisioni||[]).length)b.appendChild(el('p','vuoto','Da affrontare'));
+    (t.decisioni||[]).forEach(function(d){
+      add(b,add(el('div','dec'),el('div','tema',d.tema),el('div','scelta',d.scelta||'Da decidere'),d.motivo&&el('div','motivo',d.motivo),stato(d.stato)))
+    });
+    add(s,add(r,b))
+  });
+
+  if((D.direzioni||[]).length){
+    s=sez('Direzioni visive');var g=el('div','dirs');s.appendChild(g);
+    D.direzioni.forEach(function(d){
+      var c=el('article','dir'+(d.scelta?' si':'')),v=el('div','hero'),t=el('strong','',d.titolo),a=el('i');
+      v.style.background=d.fondo;v.style.color=d.testo;t.style.fontFamily=d.font||'inherit';a.style.background=d.accento;
+      add(v,t,a);
+      add(c,v,el('h3','',d.nome+(d.scelta?' (scelta)':'')),el('p','',d.idea));
+      if(d.riferimento){var r=el('p','','Riferimento: ');if(/^https?:\/\//.test(d.url||'')){var l=el('a','',d.riferimento);l.href=d.url;l.target='_blank';l.rel='noopener';r.appendChild(l)}else r.appendChild(document.createTextNode(d.riferimento));c.appendChild(r)}
+      add(c,d.pregio&&el('p','','Pregio: '+d.pregio),d.rischio&&el('p','','Rischio: '+d.rischio));
+      g.appendChild(c)
+    })
+  }
+  if((D.struttura||[]).length){
+    s=sez('Struttura del sito');var o=el('ol');s.appendChild(o);
+    D.struttura.forEach(function(x){
+      var b=el('div');b.appendChild(el('h3','',x.titolo));
+      [['Risponde a',x.dubbio],['Prova',x.prova],['Azione',x.azione]].forEach(function(k){if(k[1])b.appendChild(el('p','',k[0]+': '+k[1]))});
+      add(o,add(el('li'),b))
+    })
+  }
+  if((D.mancano||[]).length){s=sez('Da ottenere');var u=el('ul');D.mancano.forEach(function(x){u.appendChild(el('li','',x))});s.appendChild(u)}
+})();
+</script>
+</body>
+</html>

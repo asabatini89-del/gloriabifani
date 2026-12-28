@@ -67,6 +67,19 @@
     <h2>Cinque temi, una sola persona che li tiene insieme.</h2>
     <p>In banca ogni tema ha il suo sportello. Qui investimenti, protezione, risparmio ed eredità si decidono guardando la famiglia intera, con chi ne conosce la storia.</p>
   </div>
+  <div class="split" id="split" aria-label="Un patrimonio diviso in cinque aree">
+    <div class="split-pin">
+      <p class="split-cap"><span class="c1">Un patrimonio solo.</span><span class="c2">Cinque decisioni che si tengono insieme.</span></p>
+      <div class="bar">
+        <div class="seg" style="--w:30;--c:#2747A8"><b>Investimenti</b></div>
+        <div class="seg" style="--w:19;--c:#3f5fbf"><b>Tutela</b></div>
+        <div class="seg" style="--w:21;--c:#6b84d1"><b>Risparmio</b></div>
+        <div class="seg" style="--w:16;--c:#121A22"><b>Passaggio ai figli</b></div>
+        <div class="seg" style="--w:14;--c:#4a5560"><b>Eredità</b></div>
+      </div>
+      <p class="split-note">Proporzioni di esempio: ogni famiglia ha le sue.</p>
+    </div>
+  </div>
   <div class="areas">
     <article class="area rv" id="a-investimenti">
       <h3>Investimenti</h3>
@@ -102,6 +115,21 @@
   <p class="also rv">Seguo anche mutui e finanziamenti, quando servono a un progetto della famiglia.</p>
 </section>
 
+<!-- 2b · Tre generazioni -->
+<section class="gen" id="generazioni">
+  <div class="gen-pin w">
+    <div class="gen-hd"><h2>Da una generazione all'altra.</h2><p>Il patrimonio di una famiglia attraversa tre momenti. Io ti seguo in tutti e tre.</p></div>
+    <div class="track">
+      <div class="line"><i class="fill"></i><span class="dot"></span></div>
+      <ol>
+        <li><span class="node"></span><div class="col"><i style="--h:.42"></i></div><b>Ciò che si riceve</b><span>L'eredità dei genitori, da capire, sistemare e far fruttare.</span></li>
+        <li><span class="node"></span><div class="col"><i style="--h:1"></i></div><b>Ciò che si costruisce</b><span>Investimenti, risparmio e tutela negli anni del lavoro.</span></li>
+        <li><span class="node"></span><div class="col two"><i style="--h:.5"></i><i style="--h:.5"></i></div><b>Ciò che si lascia</b><span>Il passaggio ai figli, preparato per tempo e chiaro per tutti.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <!-- 3 · Recensioni -->
 <section class="sec w" id="recensioni">
   <div class="sec-hd rv">
@@ -123,7 +151,7 @@
     <h2>Si comincia con una conversazione.</h2>
     <p>Senza impegno, di persona o in videochiamata. Poi decidi tu se andare avanti.</p>
   </div>
-  <ol class="steps">
+  <ol class="steps"><span class="steps-line" aria-hidden="true"><i></i></span>
     <li class="rv"><h3>Il primo incontro</h3><p>Mi racconti la tua famiglia, quello che hai e quello che vorresti. Io ti spiego come lavoro e rispondo alle tue domande.</p></li>
     <li class="rv" style="--d:.1s"><h3>Il piano</h3><p>Mettiamo per iscritto obiettivi, tempi e rischi accettabili. Scegliamo insieme come investire, proteggere e preparare il passaggio ai figli.</p></li>
     <li class="rv" style="--d:.2s"><h3>Negli anni</h3><p>Ci rivediamo con regolarità e ogni volta che qualcosa cambia: un figlio, una casa, un'eredità, la pensione.</p></li>
@@ -243,6 +271,8 @@
   </div>
 </footer>
 
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

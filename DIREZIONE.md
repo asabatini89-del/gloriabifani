@@ -38,7 +38,7 @@ STRUTTURA (pagina unica):
   8. Raccontami da dove vuoi partire. (modulo)
 LEVE DI VENDITA:
 - A chi affido i soldi? → riprova sociale e autorevolezza → recensioni, Credem, numeri →
-  12 recensioni Google a 5 stelle, 15 mln, 100+ clienti, 10+ anni (da approvare Credem)
+  12 recensioni Google a 5 stelle, 35 mln, 200+ clienti, 10+ anni (da approvare Credem)
 - Quanto mi costa? → trasparenza → "Come lavoro" → remunerazione: DA FORNIRE
 - Ho abbastanza patrimonio? → primo passo senza soglia → "Come lavoro" → minimo: DA CONFERMARE
 - Ho già la mia banca → meccanismo distintivo → aree → una persona sola per tutta la famiglia

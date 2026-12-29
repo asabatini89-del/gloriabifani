@@ -26,7 +26,7 @@ Non usa server: prepara un'email a gbifani@pfcredem.it nell'app di posta del vis
 
 ## Cosa manca prima di pubblicare
 - Testi delle 12 recensioni Google e link diretto alla scheda.
-- Approvazione Credem: qualifica "Consulente patrimoniale", numeri (15 mln, 100+ clienti, 10+ anni),
+- Approvazione Credem: qualifica "Consulente patrimoniale", numeri (35 mln, 200+ clienti, 10+ anni),
   recensioni e testi del sito.
 - Come è remunerata la consulenza; se esiste un patrimonio minimo.
 - Due o tre frasi di Gloria su di sé.
